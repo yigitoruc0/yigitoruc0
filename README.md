@@ -13,7 +13,7 @@
 ## 🚀 About me
 
 - 🎓 4th-year student, graduating in June 2027
-- 💼 Previously Frontend Software Developer at **LegiFix** and Software Intern at **Barfas Otomasyon**
+- 💼 Software Intern at **Barfas Otomasyon** and Previously Frontend Software Developer at **LegiFix**
 - 🔭 Building **StratLab**, a web platform for a 3D printing brand
 - 🤝 Open to internships and frontend / full-stack projects
 
